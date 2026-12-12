@@ -1,0 +1,8 @@
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.metrozoads.com/sitemap.xml
