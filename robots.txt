@@ -1,8 +1,26 @@
+# Metrozo Ads – allow search engines and AI assistants
+User-agent: *
+Allow: /
 
 User-agent: OAI-SearchBot
 Allow: /
 
-User-agent: *
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Bingbot
 Allow: /
 
 Sitemap: https://www.metrozoads.com/sitemap.xml
