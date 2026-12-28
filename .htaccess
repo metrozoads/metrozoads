@@ -1,12 +1,4 @@
-# Metrozo Ads – old page links to the new one-page site
 RewriteEngine On
 RewriteRule ^careers/?$ /#careers [R=301,NE,L]
 RewriteRule ^industry/.*$ /#industries [R=301,NE,L]
 DirectoryIndex index.html
-<IfModule mod_expires.c>
-  ExpiresActive On
-  ExpiresByType image/webp "access plus 1 month"
-  ExpiresByType image/jpeg "access plus 1 month"
-  ExpiresByType text/css "access plus 1 week"
-  ExpiresByType application/javascript "access plus 1 week"
-</IfModule>
